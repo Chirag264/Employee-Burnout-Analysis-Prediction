@@ -5,13 +5,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-2B7BB9)
 ![Program](https://img.shields.io/badge/VOIS%20for%20Tech-AICTE%20AI%2FML-3CA65B)
 
-- **Student Name:** CHIRAGBHAI PRAVINBHAI UNAGAR
-- **Student ID:** `STU57813c5f941fc1793420350`
-- **Internship ID:** `INTERNSHIP_17913747656ac635adf3591`
-- **College:** Government Engineering College, Rajkot
-- **Organization:** Edunet Foundation
 - **Program:** VOIS for Tech – AICTE Internship (Artificial Intelligence & Machine Learning)
-- **Duration:** 11 November 2026 – 10 December 2026
 - **GitHub Repository:** [https://github.com/Chirag264/Employee-Burnout-Analysis-Prediction](https://github.com/Chirag264/Employee-Burnout-Analysis-Prediction)
 
 ---
@@ -137,7 +131,7 @@ Five clean pages powered directly by `burnout_model.joblib`:
 2. **Predict Burn Rate** — 6 validated inputs, **`PREDICT BURN RATE`** button, explicit clipping note, 0–1 progress bar, comparison chart vs dataset mean (`0.452`), key factor explanation, and optional **session-only prediction history**.
 3. **Dataset Overview** — Live Excel inspection, missing values table, and EDA charts.
 4. **Model Performance** — Actual CV/tuning tables, test metrics, Actual vs Predicted & Feature Importance charts.
-5. **About Project** — Verified student/internship details, recommendations, and ethical disclaimer.
+5. **About Project** — Internship overview, recommendations, and ethical disclaimer.
 
 ---
 
