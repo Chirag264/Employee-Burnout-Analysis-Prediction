@@ -7,6 +7,7 @@
 
 - **Program:** VOIS for Tech – AICTE Internship (Artificial Intelligence & Machine Learning)
 - **GitHub Repository:** [https://github.com/Chirag264/Employee-Burnout-Analysis-Prediction](https://github.com/Chirag264/Employee-Burnout-Analysis-Prediction)
+- **Streamlit App:** Run locally with `streamlit run app.py` → `http://localhost:8501` *(optional: deploy on Streamlit Community Cloud for a public URL)*
 
 ---
 
@@ -160,10 +161,11 @@ Employee-Burnout-Analysis-Prediction/
 ├── app.py
 ├── burnout_model.joblib
 ├── Employee_Burnout_Analysis.ipynb
-├── Final_Project_Presentation.pptx
 ├── README.md
 └── requirements.txt
 ```
+
+*(Note: `Final_Project_Presentation.pptx` is kept locally and excluded from Git — submitted directly through the VOIS Portal and Google Form.)*
 
 ---
 

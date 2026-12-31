@@ -23,6 +23,9 @@ Thumbs.db
 .vscode/
 *.log
 
+# Presentation submitted directly on VOIS Portal & Google Form (kept locally)
+Final_Project_Presentation.pptx
+
 # Unused extra chart/code PNGs already embedded inside notebook/PPTX
 outputs/charts/01_missing_values.png
 outputs/charts/03_categorical_distributions.png
