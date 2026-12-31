@@ -12,7 +12,7 @@
 - **Organization:** Edunet Foundation
 - **Program:** VOIS for Tech – AICTE Internship (Artificial Intelligence & Machine Learning)
 - **Duration:** 11 November 2026 – 10 December 2026
-- **GitHub Repository:** `[Insert Public GitHub Repository URL Here]`
+- **GitHub Repository:** [https://github.com/Chirag264/Employee-Burnout-Analysis-Prediction](https://github.com/Chirag264/Employee-Burnout-Analysis-Prediction)
 
 ---
 
@@ -160,9 +160,9 @@ Employee-Burnout-Analysis-Prediction/
 ├── dataset/
 │   └── Workforce_Wellness_Analytics.xlsx
 ├── outputs/
-│   ├── charts/                  # 10 EDA & evaluation charts
+│   ├── charts/                  # 6 charts used by app.py & README
 │   ├── model_results/           # CV CSV, tuning CSV, metrics JSON, importance CSV
-│   └── screenshots/             # 4 real code PNGs + 2 real Streamlit PNGs
+│   └── screenshots/             # Live Streamlit screenshots used by README
 ├── app.py
 ├── burnout_model.joblib
 ├── Employee_Burnout_Analysis.ipynb
@@ -199,7 +199,7 @@ streamlit run app.py
 
 - `.gitignore` is included to keep caches, virtual environments, checkpoints, and secrets out of Git.
 - Verify dataset sharing permission under your internship program before making the Excel file public.
-- Replace `[Insert Public GitHub Repository URL Here]` above after pushing to GitHub.
+- **GitHub Repository:** All essential files are published at [github.com/Chirag264/Employee-Burnout-Analysis-Prediction](https://github.com/Chirag264/Employee-Burnout-Analysis-Prediction).
 
 ## Limitations
 
