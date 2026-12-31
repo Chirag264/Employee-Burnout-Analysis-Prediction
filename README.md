@@ -7,7 +7,7 @@
 
 - **Program:** VOIS for Tech – AICTE Internship (Artificial Intelligence & Machine Learning)
 - **GitHub Repository:** [https://github.com/Chirag264/Employee-Burnout-Analysis-Prediction](https://github.com/Chirag264/Employee-Burnout-Analysis-Prediction)
-- **Streamlit App:** Run locally with `streamlit run app.py` → `http://localhost:8501` *(optional: deploy on Streamlit Community Cloud for a public URL)*
+- **Live Streamlit App:** [https://employee-burnout-analysis-prediction-by-chirag-unagar.streamlit.app/](https://employee-burnout-analysis-prediction-by-chirag-unagar.streamlit.app/)
 
 ---
 
@@ -125,6 +125,8 @@ This cuts test **RMSE by 69.4%** relative to the baseline mean predictor. Raw pr
 ---
 
 ## Streamlit Web Application (`app.py`)
+
+**Live Demo:** [https://employee-burnout-analysis-prediction-by-chirag-unagar.streamlit.app/](https://employee-burnout-analysis-prediction-by-chirag-unagar.streamlit.app/)
 
 Five clean pages powered directly by `burnout_model.joblib`:
 
